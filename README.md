@@ -1,16 +1,11 @@
 <div align="center">
 
-<a href="https://muhammad-abdullah022.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Abdullah. Oracle Technical Consultant at OraDigitals, Flutter developer and software engineer in Okara, Pakistan.">
-  </picture>
-</a>
+<a href="https://muhammad-abdullah022.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Muhammad Abdullah, Oracle Technical Consultant at OraDigitals. Flutter developer and software engineer in Okara, Pakistan."></picture></a>
 
-<a href="https://muhammad-abdullah022.github.io/"><img src="assets/plate-portfolio.svg" height="42" alt="Portfolio"></a>&nbsp;
-<a href="https://www.linkedin.com/in/muhammad-abdullah-79aa29316"><img src="assets/plate-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
-<a href="mailto:muhammadabdullah77199@gmail.com"><img src="assets/plate-email.svg" height="42" alt="Email me"></a>&nbsp;
-<a href="https://www.oradigitals.com/"><img src="assets/plate-company.svg" height="42" alt="OraDigitals"></a>
+<a href="https://muhammad-abdullah022.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="48" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/muhammad-abdullah-79aa29316"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="48" alt="LinkedIn"></picture></a>
+<a href="mailto:muhammadabdullah77199@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="48" alt="Email"></picture></a>
+<a href="https://www.oradigitals.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-company-dark.svg"><img src="assets/link-company-light.svg" height="48" alt="OraDigitals"></picture></a>
 
 </div>
 
@@ -20,10 +15,10 @@ I customise Oracle E-Business Suite for enterprise clients at [OraDigitals](http
 
 <div align="center">
 
-<a href="https://muhammad-abdullah022.github.io/#apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mobile-dark.svg"><img src="assets/card-mobile-light.svg" width="49%" alt="Mobile apps: Flutter apps for daily life"></picture></a>
-<a href="https://muhammad-abdullah022.github.io/#web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web-dark.svg"><img src="assets/card-web-light.svg" width="49%" alt="Web apps: Dashboards for the browser"></picture></a>
-<a href="https://muhammad-abdullah022.github.io/#erp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-erp-dark.svg"><img src="assets/card-erp-light.svg" width="49%" alt="Oracle ERP: EBS forms and reports"></picture></a>
-<a href="https://muhammad-abdullah022.github.io/#story"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-story-dark.svg"><img src="assets/card-story-light.svg" width="49%" alt="My story: Experience and education"></picture></a>
+<a href="https://muhammad-abdullah022.github.io/#apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-mobile-dark.svg"><img src="assets/section-mobile-light.svg" width="49%" alt="Mobile apps: Cross-platform Flutter apps"></picture></a>
+<a href="https://muhammad-abdullah022.github.io/#web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-web-dark.svg"><img src="assets/section-web-light.svg" width="49%" alt="Web apps: Dashboards for the browser"></picture></a>
+<a href="https://muhammad-abdullah022.github.io/#erp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-erp-dark.svg"><img src="assets/section-erp-light.svg" width="49%" alt="Oracle ERP: EBS forms and reports"></picture></a>
+<a href="https://muhammad-abdullah022.github.io/#story"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-experience-dark.svg"><img src="assets/section-experience-light.svg" width="49%" alt="Experience: Work history and education"></picture></a>
 
 <sub>Each card opens a section of my portfolio.</sub>
 
@@ -61,20 +56,20 @@ My final year project: a healthcare app for Pakistan with separate patient, doct
 - **Migration:** moving EBS applications across Development, Test, UAT and Production
 - **Documentation:** MD-50, MD-70 and action plans
 
-## Toolbox
+## Technical skills
 
-| Area | What I use |
+| Area | Technologies |
 |:--|:--|
 | **Oracle** | E-Business Suite, APEX, Forms, Reports, BI Publisher, SQL, PL/SQL |
 | **Mobile** | Flutter, Dart, Java, Android Studio |
 | **Backend and data** | REST APIs, FastAPI, Flask, Firebase, MySQL, MongoDB |
 | **Infrastructure** | Network security, firewall setup, n8n automation |
-| **Everyday tools** | Git, GitHub, VS Code, SQL Developer, TOAD |
+| **Tools** | Git, GitHub, VS Code, SQL Developer, TOAD |
 
 <br>
 
 <div align="center">
 
-**Got a project in mind?** An EBS form, a report, a mobile app or a website: [send me an email](mailto:muhammadabdullah77199@gmail.com).
+For Oracle EBS, mobile or web projects, [contact me by email](mailto:muhammadabdullah77199@gmail.com).
 
 </div>

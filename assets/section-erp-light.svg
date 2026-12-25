@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 370 106" width="370" height="106" role="img" aria-label="Oracle ERP: EBS forms and reports" font-family="Onest,'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<rect x=".5" y=".5" width="359" height="95" rx="10" fill="#faf8f5" stroke="#ddd6cc"/>
+<g transform="translate(20 20)"><rect width="56" height="56" rx="10" fill="#f1e4e4"/><g fill="none" stroke="#7a2638" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="28" cy="15" rx="15" ry="5.500"/><path d="M13 15v26c0 3 6.700 5.500 15 5.500S43 44 43 41V15M13 28c0 3 6.700 5.500 15 5.500S43 31 43 28"/></g></g>
+<text x="94" y="45" font-size="21" font-weight="600" letter-spacing="-.3" fill="#1b1f24">Oracle ERP</text>
+<text x="94" y="69" font-size="15" fill="#5f5a53">EBS forms and reports</text>
+<path d="M326 41l7 7-7 7" fill="none" stroke="#5f5a53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

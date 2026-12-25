@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 370 106" width="370" height="106" role="img" aria-label="Web apps: Dashboards for the browser" font-family="Onest,'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<rect x=".5" y=".5" width="359" height="95" rx="10" fill="#faf8f5" stroke="#ddd6cc"/>
+<g transform="translate(20 20)"><rect width="56" height="56" rx="10" fill="#f1e4e4"/><g fill="none" stroke="#7a2638" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="13" width="38" height="30" rx="5"/><path d="M9 22h38M17 36v-5M24.500 36v-8M32 36v-4M39.500 36v-7"/></g></g>
+<text x="94" y="45" font-size="21" font-weight="600" letter-spacing="-.3" fill="#1b1f24">Web apps</text>
+<text x="94" y="69" font-size="15" fill="#5f5a53">Dashboards for the browser</text>
+<path d="M326 41l7 7-7 7" fill="none" stroke="#5f5a53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

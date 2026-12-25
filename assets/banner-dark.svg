@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-labelledby="t d" font-family="Onest,'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<title id="t">Muhammad Abdullah</title>
+<desc id="d">Oracle Technical Consultant at OraDigitals. Flutter developer and software engineer in Okara, Pakistan.</desc>
+<rect x=".5" y=".5" width="879" height="263" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="46" y="112" font-size="46" font-weight="600" letter-spacing="-1.2" fill="#f0f3f6">Muhammad Abdullah</text>
+<text x="48" y="154" font-size="21" font-weight="600" fill="#e08a9b">Oracle Technical Consultant at OraDigitals</text>
+<text x="48" y="186" font-size="17" fill="#a3abb5">Flutter developer and software engineer, Okara, Pakistan</text>
+<path d="M558 52V212" stroke="#30363d" stroke-width="1.5"/>
+<text x="596" y="74" font-size="14" font-weight="600" fill="#e08a9b">Oracle</text><text x="596" y="97" font-size="17" fill="#f0f3f6">EBS, Forms, Reports, PL/SQL</text><text x="596" y="134" font-size="14" font-weight="600" fill="#e08a9b">Mobile</text><text x="596" y="157" font-size="17" fill="#f0f3f6">Flutter, Dart, Firebase</text><text x="596" y="194" font-size="14" font-weight="600" fill="#e08a9b">Backend</text><text x="596" y="217" font-size="17" fill="#f0f3f6">REST APIs, FastAPI, MySQL</text>
+</svg>

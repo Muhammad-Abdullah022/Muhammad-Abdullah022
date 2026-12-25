@@ -16,16 +16,16 @@
 
 I customise Oracle E-Business Suite for enterprise clients at [OraDigitals](https://www.oradigitals.com/), and I build cross-platform mobile apps with Flutter. I'm also studying BS Software Engineering at COMSATS University Islamabad, and currently learning advanced Flutter and the MERN stack.
 
-## Pick a door
+## Explore my work
 
 <div align="center">
 
-<a href="https://muhammad-abdullah022.github.io/#apps"><img src="assets/door-mobile.svg" width="23%" alt="Mobile apps"></a>
-<a href="https://muhammad-abdullah022.github.io/#web"><img src="assets/door-web.svg" width="23%" alt="Web apps"></a>
-<a href="https://muhammad-abdullah022.github.io/#erp"><img src="assets/door-erp.svg" width="23%" alt="Oracle ERP"></a>
-<a href="https://muhammad-abdullah022.github.io/#story"><img src="assets/door-story.svg" width="23%" alt="My story"></a>
+<a href="https://muhammad-abdullah022.github.io/#apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mobile-dark.svg"><img src="assets/card-mobile-light.svg" width="49%" alt="Mobile apps: Flutter apps for daily life"></picture></a>
+<a href="https://muhammad-abdullah022.github.io/#web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web-dark.svg"><img src="assets/card-web-light.svg" width="49%" alt="Web apps: Dashboards for the browser"></picture></a>
+<a href="https://muhammad-abdullah022.github.io/#erp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-erp-dark.svg"><img src="assets/card-erp-light.svg" width="49%" alt="Oracle ERP: EBS forms and reports"></picture></a>
+<a href="https://muhammad-abdullah022.github.io/#story"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-story-dark.svg"><img src="assets/card-story-light.svg" width="49%" alt="My story: Experience and education"></picture></a>
 
-<sub>Each door opens a section of my portfolio.</sub>
+<sub>Each card opens a section of my portfolio.</sub>
 
 </div>
 

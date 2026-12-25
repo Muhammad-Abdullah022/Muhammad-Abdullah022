@@ -1,117 +1,80 @@
 <div align="center">
-  <h1>Hi there 👋, I'm Muhammad Abdullah 👨‍💻</h1>
-  <p><b>Flutter Developer | Mobile App Developer</b></p>
-  <p><b>Oracle EBS | ERP Solutions | IT Infrastructure & Security</b></p>
-  <p>📍Okara | Pakistan</p>
 
-  <a href="linkedin.com/in/muhammad-abdullah-guest-posting-79aa29316" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+<a href="https://muhammad-abdullah022.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Abdullah. Oracle Technical Consultant at OraDigitals, Flutter developer and software engineer in Okara, Pakistan.">
+  </picture>
+</a>
 
-  <a href="muhammadabdullah77199@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<a href="https://muhammad-abdullah022.github.io/"><img src="assets/plate-portfolio.svg" height="42" alt="Portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/muhammad-abdullah-79aa29316"><img src="assets/plate-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:muhammadabdullah77199@gmail.com"><img src="assets/plate-email.svg" height="42" alt="Email me"></a>&nbsp;
+<a href="https://www.oradigitals.com/"><img src="assets/plate-company.svg" height="42" alt="OraDigitals"></a>
 
 </div>
 
-<br/>
+I customise Oracle E-Business Suite for enterprise clients at [OraDigitals](https://www.oradigitals.com/), and I build cross-platform mobile apps with Flutter. I'm also studying BS Software Engineering at COMSATS University Islamabad, and currently learning advanced Flutter and the MERN stack.
 
-### 👨‍💻 About Me
-
-* 📱 Flutter Mobile App Developer
-* 🚀 Building **Modern Android & Cross-Platform Apps**
-* 🔗 Working with **REST APIs & Backend Integration**
-* 🎨 Passionate about **Clean UI / UX Design**
-* 🏢 Oracle EBS Developer & ERP Consultant
-* ⚙️ Skilled in **Oracle Forms, Reports, SQL & PL/SQL**
-* 🗄️ Working with **Oracle Database & EBS Application Development**
-* 🔄 Experience in **EBS Customization, Reports & Application Migration**
-* 💻 Currently learning **Advanced Flutter & MERN Stack**
-
-<br/>
-
-
-### 🛠️ Mobile Development Stack
-
-**Languages**  
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-**Frameworks**  
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-
-**Backend & Database**  
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
-**Tools**  
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-GitHub-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<br/>
-
-### 🛠️ Core Technical Expertise
-
-**Oracle Ecosystem & ERP**<br/>
-<img src="https://img.shields.io/badge/Oracle_EBS-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle EBS" />
-<img src="https://img.shields.io/badge/Oracle_Apex-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Apex" />
-
-**IT Infrastructure & Security**<br/>
-<img src="https://img.shields.io/badge/Network_Security-Shield-green?style=for-the-badge&logo=fortinet&logoColor=white" alt="Security" />
-<img src="https://img.shields.io/badge/Firewall_Setup-E02020?style=for-the-badge&logo=pfsense&logoColor=white" alt="Firewall" />
-
-**Automation & Workflow**<br/>
-<img src="https://img.shields.io/badge/n8n_Integrations-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/SQL-Expert-CC6699?style=for-the-badge&logo=oracle&logoColor=white" alt="SQL" />
-
-<br/>
-
-### 🚀 Projects
-
-📱 **Music App (Flutter)**  
-- API-based music application  
-- Song list, artists, images & music player UI  
-
-🏥 **Hospital Management System**  
-- MERN Stack Web Application  
-- Admin Dashboard + Patient & Doctor modules  
-
-📚 **Library Management System**  
-- Java OOP Desktop Application  
-- GUI-based system for managing books & members  
-
-🏢 **Oracle EBS Customization & Development**  
-- Oracle Forms & Reports development  
-- SQL & PL/SQL Packages, Procedures & Functions  
-- Oracle EBS application customization  
-- Database objects and business process integration  
-
-📊 **Oracle BI Publisher Reporting**  
-- Developed BI Publisher Reports for Oracle EBS  
-- Created RTF Templates and SQL Data Models  
-- Report customization, testing & deployment  
-
-🔄 **Oracle EBS Application Migration**  
-- EBS application migration and deployment  
-- Instance testing and issue resolution  
-- MD-50 / MD-70 documentation & action plans  
-
-<br/>
-
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Muhammad-Abdullah022&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammad-Abdullah022&theme=tokyonight&hide_border=true"/>
-</p>
-
----
+## Pick a door
 
 <div align="center">
-  <sub>"Turning ideas into powerful mobile apps 🚀"</sub>
+
+<a href="https://muhammad-abdullah022.github.io/#apps"><img src="assets/door-mobile.svg" width="23%" alt="Mobile apps"></a>
+<a href="https://muhammad-abdullah022.github.io/#web"><img src="assets/door-web.svg" width="23%" alt="Web apps"></a>
+<a href="https://muhammad-abdullah022.github.io/#erp"><img src="assets/door-erp.svg" width="23%" alt="Oracle ERP"></a>
+<a href="https://muhammad-abdullah022.github.io/#story"><img src="assets/door-story.svg" width="23%" alt="My story"></a>
+
+<sub>Each door opens a section of my portfolio.</sub>
+
+</div>
+
+## Featured project
+
+### [AI Smart Healthcare](https://github.com/Muhammad-Abdullah022/ai-smart-healthcare)
+
+My final year project: a healthcare app for Pakistan with separate patient, doctor and admin panels.
+
+- **Symptom checker** that asks follow-up questions, suggests the right specialist and flags emergencies
+- **Report and prescription reader** that works from a photo
+- **Live online consultations** with admin-approved doctors
+- **Assistant** that chats in English, Urdu and Roman Urdu
+
+`Flutter` `FastAPI` `MongoDB` `Gemini` `WebSocket`
+
+## More projects
+
+| Project | What it is | Built with |
+|:--|:--|:--|
+| [E-Commerce App](https://github.com/Muhammad-Abdullah022/E-Commerence_App) | Shopping app with sign-in, products, cart and checkout | Flutter, Firebase Auth, Firestore |
+| [Pomodoro App](https://github.com/Muhammad-Abdullah022/pomodoro_app) | Focus timer with session history, themes and sounds | Flutter, Provider, SQLite |
+| [Movie App](https://github.com/Muhammad-Abdullah022/black_movie_app) | Dark movie app interface with onboarding, search and detail screens | Flutter |
+| [Task Manager](https://github.com/Muhammad-Abdullah022/ai-task-manager-flask) | Web task list with priorities, deadlines and filters | Python, Flask |
+| Hospital Management System | Admin dashboard with patient and doctor modules | MERN stack |
+| Music App | Songs, artists and a player, fed by an API | Flutter, REST API |
+| Library Management System | Desktop app for managing books and members | Java |
+
+## Oracle ERP work
+
+- **Customisation:** Oracle Forms and Reports, plus PL/SQL packages, procedures, functions and triggers
+- **Reporting:** BI Publisher reports with RTF templates and SQL data models
+- **Migration:** moving EBS applications across Development, Test, UAT and Production
+- **Documentation:** MD-50, MD-70 and action plans
+
+## Toolbox
+
+| Area | What I use |
+|:--|:--|
+| **Oracle** | E-Business Suite, APEX, Forms, Reports, BI Publisher, SQL, PL/SQL |
+| **Mobile** | Flutter, Dart, Java, Android Studio |
+| **Backend and data** | REST APIs, FastAPI, Flask, Firebase, MySQL, MongoDB |
+| **Infrastructure** | Network security, firewall setup, n8n automation |
+| **Everyday tools** | Git, GitHub, VS Code, SQL Developer, TOAD |
+
+<br>
+
+<div align="center">
+
+**Got a project in mind?** An EBS form, a report, a mobile app or a website: [send me an email](mailto:muhammadabdullah77199@gmail.com).
+
 </div>
